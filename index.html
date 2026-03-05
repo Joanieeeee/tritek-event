@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tritek Academy – Event Experience</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+</head>
+
+<script>
+
+function generateQR(){
+
+let name = document.getElementById("name").value
+let link = document.getElementById("link").value
+
+let contact = name + " | Connect: " + link
+
+document.getElementById("qrcode").innerHTML=""
+
+new QRCode(document.getElementById("qrcode"), {
+text: contact,
+width: 180,
+height: 180
+})
+
+}
+
+</script>
+
+<script>
+
+const cards = document.querySelectorAll('.schedule-card');
+
+function revealCards() {
+
+const triggerBottom = window.innerHeight * 0.85;
+
+cards.forEach(card => {
+
+const cardTop = card.getBoundingClientRect().top;
+
+if(cardTop < triggerBottom){
+card.classList.add('show');
+}
+
+});
+
+}
+
+window.addEventListener('scroll', revealCards);
+
+revealCards();
+
+</script>
+
+<body>
+
+  <!-- LIVE NOW BANNER -->
+<div class="live-banner">
+  🔴 LIVE NOW — International Women’s Day Experience with Dr Adeshola Cole
+</div>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+<img src="logo.png" class="logo">
+
+<h1>International Women’s Day</h1>
+<p class="tagline">Sip • Paint • Beauty • Tech • Career</p>
+
+<a href="#details" class="scroll-btn">Enter Experience ↓</a>
+
+</section>
+
+<!-- EXPERIENCE INTRO -->
+<section class="experience-intro">
+
+<h2>Welcome — You’re Part of the Experience</h2>
+
+<p>
+Today is about connection, creativity and confidence. 
+Explore the space, meet new women, take photos, enjoy the Sip & Paint 
+and be inspired by powerful conversations throughout the day.
+</p>
+
+</section>
+
+<!-- EVENT DETAILS -->
+<section id="details" class="details-section">
+
+<h2 class="section-title">Event Information</h2>
+
+<div class="details-grid">
+
+<div class="detail-card">
+<span class="icon">📍</span>
+<h3>Location</h3>
+<p>Wenta Business Centre<br>
+Innova Science Park<br>
+1 Electric Avenue, Enfield<br>
+EN3 7XU</p>
+</div>
+
+<div class="detail-card">
+<span class="icon">📅</span>
+<h3>Date</h3>
+<p>07 March 2026</p>
+</div>
+
+<div class="detail-card">
+<span class="icon">⏰</span>
+<h3>Time</h3>
+<p>12PM – 4PM</p>
+</div>
+
+<div class="detail-card">
+<span class="icon">👗</span>
+<h3>Dress Code</h3>
+<p>Sophisticated & Chic</p>
+</div>
+
+</div>
+</section>
+
+
+
+
+<!-- DR ADESHOLA COLE SECTION -->
+<section class="host-section">
+
+<div class="host-container">
+
+<div class="host-image">
+<img src="drcole.jpg">
+</div>
+
+<div class="host-text">
+<h2>Spend the Day with Dr Adeshola Cole</h2>
+
+<p>
+Join Dr Adeshola Cole for a powerful International Women’s Day experience
+designed to inspire confidence, creativity and meaningful conversations.
+</p>
+
+<p>
+Through engaging discussions across beauty, fashion, technology and career
+growth, this event brings together ambitious women ready to elevate.
+</p>
+
+<span class="cole-tag">CEO • Mentor • Keynote Host</span>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- SPEAKERS -->
+<section class="section speakers">
+
+<h2>Today’s Speakers</h2>
+
+<div class="speaker-grid">
+
+<div class="speaker-card">
+<img src="bola.jpg" class="speaker-img">
+<h3>Bola Soremekun</h3>
+<p>Tech • Banking • Career Growth</p>
+</div>
+
+<div class="speaker-card">
+<img src="faoziyyah.jpg" class="speaker-img">
+<h3>Faoziyyah Bukhari</h3>
+<p>Women’s Health • Public Awareness</p>
+</div>
+
+<div class="speaker-card">
+<img src="damilola.jpg" class="speaker-img">
+<h3>Damilola Matte</h3>
+<p>Style • Branding • Confidence</p>
+</div>
+
+<div class="speaker-card">
+<img src="uju.jpg" class="speaker-img">
+<h3>Uju Chiahaoke</h3>
+<p>Beauty • Design • Creative Leadership</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- EXPERIENCE TIMELINE -->
+
+<section class="schedule-section">
+
+<h2 class="section-title">Today's Experience Timeline</h2>
+
+<div class="schedule-container">
+
+<div class="schedule-item">
+<span class="time">2:00 PM</span>
+<div class="schedule-card">
+<h3>Registration & Welcome Drinks</h3>
+<p>Guests arrive, register and enjoy welcome drinks while settling into the event space.</p>
+</div>
+</div>
+
+<div class="schedule-item">
+<span class="time">2:30 PM</span>
+<div class="schedule-card">
+<h3>Opening Remarks — Dr Adeshola Cole</h3>
+<p>Dr Adeshola Cole opens the International Women's Day Experience and shares the vision for the day.</p>
+</div>
+</div>
+
+<div class="schedule-item">
+<span class="time">2:45 PM</span>
+<div class="schedule-card">
+<h3>Beauty & Confidence — Uju Chiahaoke</h3>
+<p>A discussion on beauty, creativity and self-expression and how confidence empowers women.</p>
+</div>
+</div>
+
+<div class="schedule-item">
+<span class="time">3:15 PM</span>
+<div class="schedule-card">
+<h3>Women in Tech & Career Growth — Bola Soremekun</h3>
+<p>Insights on building a successful career in technology and navigating opportunities in the industry.</p>
+</div>
+</div>
+
+<div class="schedule-item">
+<span class="time">3:45 PM</span>
+<div class="schedule-card">
+<h3>Style, Branding & Confidence — Damilola Matte</h3>
+<p>Exploring how personal style and branding can influence confidence and professional presence.</p>
+</div>
+</div>
+
+<div class="schedule-item">
+<span class="time">4:15 PM</span>
+<div class="schedule-card">
+<h3>Women's Health & Awareness — Faoziyyah Bukhari</h3>
+<p>A conversation on health awareness and the importance of prioritising wellbeing.</p>
+</div>
+</div>
+
+<div class="schedule-item">
+<span class="time">4:45 PM</span>
+<div class="schedule-card">
+<h3>Sip & Paint Experience</h3>
+<p>A guided painting session where guests can relax, express creativity and connect.</p>
+</div>
+</div>
+
+<div class="schedule-item">
+<span class="time">5:15 PM</span>
+<div class="schedule-card">
+<h3>Networking & Social Hour</h3>
+<p>Guests connects, exchange ideas and build meaningful relationships.</p>
+</div>
+</div>
+
+<div class="schedule-item">
+<span class="time">5:45 PM</span>
+<div class="schedule-card">
+<h3>Closing Remarks — Dr Adeshola Cole</h3>
+<p>Final reflections on the day and appriciation for speakers and guests.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- SIP & PAINT MOMENT -->
+<section class="sip-section">
+
+<h2>Sip • Paint • Create</h2>
+
+<p>
+Take a moment to slow down, express yourself and enjoy the creative energy 
+around you. This isn’t just painting — it’s connection, confidence and joy.
+</p>
+
+</section>
+
+<!-- DIGITAL CONNECT CARD -->
+
+<!-- CONNECT CARD GENERATOR -->
+
+<section class="connect-section">
+
+<h2>Connect With Other Guests 🤝</h2>
+
+<p class="connect-text">
+Create your digital connect card and let others scan your QR code
+to connect with you instantly.
+</p>
+
+<div class="connect-card">
+
+<input type="text" id="name" placeholder="Your name">
+
+<input type="text" id="link" placeholder="LinkedIn or Instagram link">
+
+<button onclick="generateQR()" class="connect-btn">
+Generate My QR Code
+</button>
+
+<div id="qrcode"></div>
+
+<p class="connect-note">
+Show your QR code to people you meet so they can connect with you.
+</p>
+
+</div>
+
+</section>
+
+<!-- PHOTO MOMENT EXPERIENCE -->
+<section class="photo-section">
+
+  <h2>Capture The Moment 📸</h2>
+
+  <div class="photo-card">
+
+    <p class="photo-text">
+      Find the Tritek photo backdrop, take your best shot and celebrate the experience.
+      Share your glow, tag us and let the world see your moment.
+    </p>
+
+    <p class="hashtag">#TritekAcademy • #IWDExperience</p>
+
+    <a href="https://instagram.com/tritekacademy" target="_blank" class="photo-btn">
+      Tag @tritekacademy
+    </a>
+
+  </div>
+
+</section>
+
+
+
+<!-- AFFIRMATION WALL -->
+<section class="affirmation-section">
+
+<h2>Today’s Affirmation</h2>
+
+<p class="affirmation-text">
+"I am stepping into new rooms with confidence, purpose and bold energy."
+</p>
+
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+<p>© 2026 Tritek Academy — International Women’s Day Experience</p>
+</footer>
+
+
+</body>
+</html>
