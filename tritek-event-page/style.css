@@ -1,0 +1,560 @@
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background:#0f001a;
+color:white;
+}
+
+/* HERO SECTION */
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  background:linear-gradient(180deg,#2a003d 0%, #5a007a 100%);
+}
+
+.logo{
+  width:150px;
+  margin-bottom:20px;
+  filter: drop-shadow(0 8px 25px rgba(0,0,0,0.4));
+}
+
+.logo{
+  width:150px;
+  background:white;
+  padding:12px 20px;
+  border-radius:14px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.25);
+}
+
+.logo{
+  margin-bottom:25px;
+}
+
+h1{
+font-size:2.4rem;
+margin:0;
+}
+
+.tagline{
+opacity:0.8;
+margin-top:10px;
+}
+
+.scroll-btn{
+margin-top:30px;
+padding:14px 26px;
+background:white;
+color:#7602AC;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.scroll-btn:hover{
+transform:scale(1.1);
+}
+
+/* SECTIONS */
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+/* GLASS CARD STYLE */
+.glass-card{
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(14px);
+border-radius:24px;
+padding:30px;
+margin:auto;
+max-width:420px;
+box-shadow:0 20px 50px rgba(0,0,0,0.3);
+}
+
+/* SPEAKER CARDS */
+.section-title{
+margin-bottom:20px;
+}
+
+.speaker-card{
+background:linear-gradient(135deg,#2a003f,#4a0070);
+border-radius:20px;
+padding:20px;
+margin:15px auto;
+max-width:420px;
+transition:0.3s;
+}
+
+.speaker-card:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* SPEAKERS SECTION */
+
+.speakers h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.speaker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.speaker-card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.speaker-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.speaker-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #c26cff;
+}
+
+/* ===== DR COLE SECTION ===== */
+
+/* HOST SECTION */
+
+.host-section{
+    padding:80px 20px;
+    background: linear-gradient(180deg,#4a0072,#220033);
+}
+
+.host-container{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+.host-image img{
+    width:280px;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+.host-text{
+    color:white;
+    max-width:600px;
+}
+
+.host-text h2{
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.host-text p{
+    line-height:1.7;
+    opacity:0.9;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .cole-container{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .cole-image img{
+    width:100%;
+  }
+}
+
+/* EVENT DETAILS UPGRADE */
+
+.details-section{
+    padding:100px 20px;
+    text-align:center;
+    background:linear-gradient(180deg,#5b008f,#2a003f);
+}
+
+.section-title{
+    color:white;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.details-grid{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+}
+
+.detail-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:30px;
+    color:white;
+    transition:0.4s ease;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.detail-card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  padding: 40px 25px;
+  border-radius: 22px;
+
+  text-align: center;
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  transition: all 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle glow layer */
+.detail-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.08),
+    transparent
+  );
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+/* hover effect */
+.detail-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+.detail-card:hover::before {
+  opacity: 1;
+}
+
+.section {
+  padding: 80px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+footer.section {
+  opacity: 0.8;
+  font-style: italic;
+}
+
+.scroll-btn{
+  transition: all 0.3s ease;
+}
+
+.scroll-btn:hover{
+  transform: translateY(-3px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.section-intro{
+  text-align:center;
+  color:#e3cfff;
+  letter-spacing:2px;
+  font-size:14px;
+  margin-bottom:10px;
+  text-transform:uppercase;
+  opacity:0.8;
+}
+
+.section-title{
+  font-size:48px;
+  font-weight:700;
+  margin-bottom:50px;
+}
+
+/* =========================
+   NEW EVENT EXPERIENCE STYLES
+   (ADD ONLY – DO NOT DELETE OLD CSS)
+========================= */
+
+.experience-intro{
+  text-align:center;
+  padding:100px 20px 60px;
+  max-width:800px;
+  margin:auto;
+}
+
+.experience-intro h2{
+  font-size:42px;
+  margin-bottom:20px;
+}
+
+.experience-intro p{
+  opacity:0.85;
+  line-height:1.6;
+}
+
+
+/* SIP & PAINT SECTION */
+.sip-section{
+  text-align:center;
+  padding:90px 20px;
+  background:linear-gradient(180deg,#2a003d,#1a0028);
+}
+
+.sip-section h2{
+  font-size:38px;
+  margin-bottom:15px;
+}
+
+
+/* PHOTO MOMENT SECTION */
+.photo-section{
+  text-align:center;
+  padding:90px 20px;
+}
+
+.photo-section h2{
+  font-size:38px;
+  margin-bottom:15px;
+}
+
+
+/* AFFIRMATION SECTION */
+.affirmation-section{
+  text-align:center;
+  padding:100px 20px;
+  background:linear-gradient(180deg,#3a0057,#240035);
+}
+
+.affirmation-text{
+  font-size:22px;
+  max-width:700px;
+  margin:auto;
+  font-style:italic;
+  line-height:1.6;
+}
+
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  padding:60px 20px;
+  opacity:0.7;
+  font-size:14px;
+}
+
+/* =========================
+   PHOTO MOMENT UPGRADE
+========================= */
+
+.photo-section{
+  text-align:center;
+  padding:110px 20px;
+}
+
+.photo-card{
+  max-width:600px;
+  margin:auto;
+  padding:45px 30px;
+  border-radius:24px;
+  background:rgba(255,255,255,0.07);
+  backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+.photo-text{
+  line-height:1.6;
+  margin-bottom:15px;
+}
+
+.hashtag{
+  opacity:0.7;
+  margin-bottom:25px;
+  letter-spacing:1px;
+}
+
+.photo-btn{
+  display:inline-block;
+  padding:12px 26px;
+  border-radius:30px;
+  background:white;
+  color:#2a003d;
+  font-weight:600;
+  text-decoration:none;
+  transition:0.3s ease;
+}
+
+.photo-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   LIVE NOW BANNER
+========================= */
+
+.live-banner{
+  width:100%;
+  text-align:center;
+  padding:10px 15px;
+  font-size:14px;
+  letter-spacing:1px;
+  background:linear-gradient(90deg,#6a00a8,#3a0057);
+  color:white;
+  position:sticky;
+  top:0;
+  z-index:999;
+  backdrop-filter:blur(10px);
+  box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* CONNECT SECTION */
+
+.connect-section{
+  text-align:center;
+  padding:100px 20px;
+  background:linear-gradient(180deg,#2a003d,#1a0028);
+}
+
+.connect-section h2{
+  font-size:38px;
+  margin-bottom:15px;
+}
+
+.connect-text{
+  max-width:650px;
+  margin:auto;
+  margin-bottom:35px;
+  opacity:0.85;
+  line-height:1.6;
+}
+
+.connect-card{
+  max-width:520px;
+  margin:auto;
+  padding:40px 30px;
+  border-radius:24px;
+
+  background:rgba(255,255,255,0.07);
+  backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,0.08);
+
+  box-shadow:0 20px 40px rgba(0,0,0,0.35);
+}
+
+.connect-btn{
+  display:inline-block;
+  padding:14px 28px;
+  border-radius:30px;
+  background:white;
+  color:#2a003d;
+  font-weight:600;
+  text-decoration:none;
+  margin-top:10px;
+  transition:0.3s ease;
+}
+
+.connect-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 12px 30px rgba(0,0,0,0.3);
+}
+
+.connect-note{
+  margin-top:15px;
+  opacity:0.7;
+  font-size:14px;
+}
+
+.connect-card input{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+border-radius:10px;
+border:none;
+outline:none;
+font-size:14px;
+}
+/* EXPERIENCE TIMELINE */
+
+.schedule-section{
+padding:100px 20px;
+background:linear-gradient(180deg,#2a003d,#1a0028);
+text-align:center;
+}
+
+.schedule-container{
+max-width:900px;
+margin:auto;
+margin-top:60px;
+display:flex;
+flex-direction:column;
+gap:30px;
+}
+
+.schedule-item{
+display:flex;
+align-items:flex-start;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.time{
+font-weight:600;
+color:#e3cfff;
+min-width:90px;
+letter-spacing:1px;
+}
+
+.schedule-card{
+flex:1;
+background:rgba(255,255,255,0.07);
+backdrop-filter:blur(14px);
+border-radius:22px;
+padding:22px;
+text-align:left;
+border:1px solid rgba(255,255,255,0.08);
+transition:0.3s ease;
+}
+
+.schedule-card:hover{
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(0,0,0,0.35);
+}
+
+.schedule-card h3{
+margin-top:0;
+margin-bottom:6px;
+}
+
+.schedule-card p{
+opacity:0.85;
+line-height:1.6;
+}
+
+
